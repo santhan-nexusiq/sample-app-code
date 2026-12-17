@@ -1,9 +1,7 @@
 name: CI - Build Image and Update Helm Repo
 
 on:
-  push:
-    branches:
-      - main
+  workflow_dispatch:
 
 jobs:
   build-and-deploy:
